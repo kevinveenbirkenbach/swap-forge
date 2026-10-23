@@ -21,7 +21,7 @@ case "${SWAPFORGE}" in
 esac
 echo "ok: resolved from the installed package, not the source tree"
 
-for binary in findmnt swapoff chmod mkswap swapon fallocate chattr btrfs dd; do
+for binary in findmnt swapoff fallocate chmod mkswap swapon chattr btrfs; do
     command -v "${binary}" >/dev/null || fail "${binary} is missing from the image"
 done
 echo "ok: every declared binary is present"
