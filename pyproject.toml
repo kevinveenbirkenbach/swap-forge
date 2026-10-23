@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "swap-forge"
-version = "1.0.0"
+version = "1.0.1"
 description = "Create, resize and register a Linux swapfile, btrfs aware."
 readme = "README.md"
 requires-python = ">=3.10"
