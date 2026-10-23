@@ -1,0 +1,4 @@
+git@github.com:kevinveenbirkenbach/swap-forge.git
+ssh://git@git.veen.world:2201/kevinveenbirkenbach/swap-forge.git
+ssh://git@code.infinito.nexus:2201/kevinveenbirkenbach/swap-forge.git
+https://pypi.org/project/swap-forge/
